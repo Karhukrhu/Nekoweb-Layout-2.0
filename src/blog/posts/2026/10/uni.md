@@ -1,7 +1,7 @@
 ---
 title: Why I Dropped Out of University
 date: 2026-10-17
-categories: ["personal"]
+categories: ["personal", "studying"]
 tags: post
 description: "I try to depict my mental struggles during uni years as accuratley as I can."
 warning: "suicidal thoughts, mild swearing"
