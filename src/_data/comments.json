@@ -1,4 +1,21 @@
 [
+    {
+    "id": "c11",
+    "name": "Speruruq",
+    "website": "https://kjaereste.nekoweb.org",
+    "comment": "(The linked site is freshly in development, there is nothing to see there. However one day it will be done, and I can be found there then.)\n\nHello again, I'm sorry to hear about your muncipality job, but I'm happy to hear that you're finally getting to do something that you like! It takes time to get into a creative process such as graphic design, and that's totally normal. I can relate with having a short attention span so much. I couldn't get back to working after breaks. But lately I've started to understand it better with some reading.\n\nI'd suggest that you mind what you do in those breaks more than how often you take breaks, in this age of short form content, when our minds are already seeking stimulation everywhere, it can be difficult to return to a low stimulation activity after a high stimulation one. Such as watching a TV show, doomscrolling, or even eating something sugary etc.\n\nNowadays it's called dopamine loading, albeit I dislike the name. Doing something with little to no stimulation can help, such as staring at a wall for a couple minutes because it'll make the brain go \"Ah, I'd do anything for the tiniest bit of stimulation right now.\" which might make it easier to go back to work. Anyways apologies for the unsolicited advisory rant. I got a bit distracted there.",
+    "slug": "work",
+    "date": "November 27, 2026"
+  },
+    {
+    "id": "c12",
+    "reply_to": "c11",
+    "name": "Karhukarhu",
+    "comment": "Hi! I checked your site and it looks amazing, even though there's not much to read. I like the planetary view and the pixel art!\n\nMy problem is exactly that I'm seeking for stimulation. I gave up on Instagram a while ago since I often found myself doomscrolling there. Nowadays I just start reading news and get lost in there. Staring at the wall sounds rather unappealing, so I should really try that. Thanks for the tip! Even working sounds better than that haha.\n\n And don't apologise, you have given me some great tips. I have never even given thought that I might be actually seeking for stimulation and that it hinders my concentration.",
+    "slug": "work",
+    "date": "November 28, 2026",
+    "is_author": true 
+  },
   {
     "id": "c9",
     "name": "Speruruq",
