@@ -1,5 +1,22 @@
 [
     {
+    "id": "c13",
+    "name": "läpinäkyvyys",
+    "website": "https://lapinakyvyys.nekoweb.org/",
+    "comment": "I think it's hard to know what is \"too much\" because every one measure that kind of thing differently.\n\nBut if you feel good sharing your thoughts that's also valid.\n\nIt all comes down to what you feel it's too much or not. Maybe today you share something and feel okay about it and the day after you change what you think. There's nothing wrong with that. What's important is that you feel comfortable and safe. That could mean changing the place where you post and share personal things so you can talk about stuff without feeling that you have a neon sign pointing at you, or other alternative.",
+    "slug": "blog-future",
+    "date": "November 30, 2026"
+  },
+    {
+    "id": "c14",
+    "reply_to": "c13",
+    "name": "Karhukarhu",
+    "comment": "Hello läpinäkyvyys! Yes, the problem is that I don't really know what what is too much. I don't want to leave people feeling uneasy when reading my blog.\n\nIt is true what you wrote about feeling one way on a day and other way the other. I felt rather confident whe writing about my work and unversity and now I'm kind of regretting it. I have considered starting to write personal stuff somewhere else (with a different nickname) and keep this one more general place to share my thoughts. Although I'm not really into that either, something in me really wants to share things under this account. It's kind of contradictory in some way.",
+    "slug": "blog-future",
+    "date": "November 30, 2026",
+    "is_author": true 
+  },
+  {
     "id": "c11",
     "name": "Speruruq",
     "website": "https://kjaereste.nekoweb.org",
