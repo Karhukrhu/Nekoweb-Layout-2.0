@@ -77,7 +77,7 @@ async function fetchLastFmTrack() {
     const lastfmUsername = 'karhukarhu'; 
     
     try {
-        const response = await fetch(`${backendUrl}/api/lastfm-track?username=${lastfmUsername}`);
+        const response = await fetch(`/api/listenbrainz-track?username=${listenBrainzUsername}`);
         const data = await response.json();
 
         const imgElement = document.getElementById('track-image');
