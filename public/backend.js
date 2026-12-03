@@ -71,13 +71,15 @@ async function fetchLastPlayedGame() {
 }
 
 // ==========================================
-// 2. Fetch Last.fm Track
+// 2. Fetch ListenBrainz Track (Formerly Last.fm)
 // ==========================================
 async function fetchLastFmTrack() {
-    const lastfmUsername = 'karhukarhu'; 
+    // 1. DEFINE YOUR USERNAME HERE
+    const listenBrainzUsername = 'karhukarhu'; 
     
     try {
-        const response = await fetch(`${backendUrl}/api/lastfm-track?username=${lastfmUsername}`);
+        // 2. USE ${backendUrl} SO IT ACTUALLY HITS YOUR RENDER SERVER
+        const response = await fetch(`${backendUrl}/api/listenbrainz-track?username=${listenBrainzUsername}`);
         const data = await response.json();
 
         const imgElement = document.getElementById('track-image');
@@ -108,12 +110,12 @@ async function fetchLastFmTrack() {
         setTimeout(() => checkMarquees(), 50);
 
     } catch (error) {
-        console.error("Error fetching Last.fm:", error);
+        console.error("Error fetching ListenBrainz:", error);
         document.getElementById('track-label').textContent = "Couldn't load music data.";
         document.getElementById('track-name').textContent = "";
         document.getElementById('track-artist').textContent = "";
         setTimeout(() => checkMarquees(), 50);
-        }
+    }
 }
 
 // ==========================================
